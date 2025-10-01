@@ -1,0 +1,62 @@
+[
+  {
+    "nom": "Française",
+    "type": "Cuisine",
+    "description": "Cuisine traditionnelle française"
+  },
+  {
+    "nom": "Italienne",
+    "type": "Cuisine",
+    "description": "Cuisine traditionnelle italienne"
+  },
+  {
+    "nom": "Méditerranéenne",
+    "type": "Cuisine",
+    "description": "Cuisine des pays méditerranéens"
+  },
+  {
+    "nom": "Asiatique",
+    "type": "Cuisine",
+    "description": "Cuisine d'Asie (Chine, Japon, Thaïlande, etc.)"
+  },
+  {
+    "nom": "Africaine",
+    "type": "Cuisine",
+    "description": "Cuisine des pays africains"
+  },
+  {
+    "nom": "Végétarien",
+    "type": "Régime",
+    "description": "Recettes sans viande ni poisson"
+  },
+  {
+    "nom": "Végétalien",
+    "type": "Régime",
+    "description": "Recettes sans produits d'origine animale"
+  },
+  {
+    "nom": "Sans gluten",
+    "type": "Régime",
+    "description": "Recettes sans gluten"
+  },
+  {
+    "nom": "Sans lactose",
+    "type": "Régime",
+    "description": "Recettes sans produits laitiers"
+  },
+  {
+    "nom": "Facile",
+    "type": "Difficulté",
+    "description": "Recettes simples à réaliser"
+  },
+  {
+    "nom": "Moyen",
+    "type": "Difficulté",
+    "description": "Recettes de difficulté intermédiaire"
+  },
+  {
+    "nom": "Difficile",
+    "type": "Difficulté",
+    "description": "Recettes complexes nécessitant une certaine expertise"
+  }
+]

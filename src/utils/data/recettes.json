@@ -1,0 +1,414 @@
+[
+  {
+    "titre": "Ratatouille Niçoise",
+    "description": "Une délicieuse ratatouille traditionnelle de la région niçoise, parfaite en plat d'accompagnement ou en plat principal avec du riz ou du pain.",
+    "ingredients": [
+      {
+        "nom": "Aubergine",
+        "quantite": "2",
+        "unite": ""
+      },
+      {
+        "nom": "Courgette",
+        "quantite": "3",
+        "unite": ""
+      },
+      {
+        "nom": "Poivron rouge",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Poivron jaune",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Tomate",
+        "quantite": "4",
+        "unite": ""
+      },
+      {
+        "nom": "Oignon",
+        "quantite": "2",
+        "unite": ""
+      },
+      {
+        "nom": "Gousse d'ail",
+        "quantite": "3",
+        "unite": ""
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": "4",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Thym",
+        "quantite": "1",
+        "unite": "cuillère à café"
+      },
+      {
+        "nom": "Basilic frais",
+        "quantite": "5",
+        "unite": "feuilles"
+      },
+      {
+        "nom": "Sel",
+        "quantite": "1",
+        "unite": "pincée"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": "1",
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Laver et couper tous les légumes en cubes d'environ 2 cm.",
+      "Dans une grande poêle, faire chauffer l'huile d'olive à feu moyen-vif.",
+      "Ajouter les oignons et l'ail, faire revenir jusqu'à ce qu'ils deviennent translucides.",
+      "Ajouter les poivrons et faire cuire 5 minutes.",
+      "Ajouter les aubergines et les courgettes, faire cuire 10 minutes en remuant régulièrement.",
+      "Ajouter les tomates, le thym, le sel et le poivre.",
+      "Réduire le feu et laisser mijoter à couvert pendant 20 minutes.",
+      "Vérifier l'assaisonnement et ajouter du sel et du poivre au besoin.",
+      "Garnir de basilic frais avant de servir."
+    ],
+    "tempsPreparation": 20,
+    "tempsCuisson": 35,
+    "difficulte": "Facile",
+    "typeCuisine": "Française",
+    "regimeAlimentaire": ["Végétarien", "Végétalien", "Sans gluten", "Sans lactose"],
+    "calories": 150,
+    "noteMoyenne": 4.5,
+    "nombreAvis": 12
+  },
+  {
+    "titre": "Quiche Lorraine",
+    "description": "Une quiche lorraine traditionnelle avec une garniture crémeuse à base d'œufs, de crème et de lardons.",
+    "ingredients": [
+      {
+        "nom": "Pâte brisée",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Lardons",
+        "quantite": "200",
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "quantite": "4",
+        "unite": ""
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": "20",
+        "unite": "cl"
+      },
+      {
+        "nom": "Lait",
+        "quantite": "10",
+        "unite": "cl"
+      },
+      {
+        "nom": "Gruyère râpé",
+        "quantite": "100",
+        "unite": "g"
+      },
+      {
+        "nom": "Muscade",
+        "quantite": "1",
+        "unite": "pincée"
+      },
+      {
+        "nom": "Sel",
+        "quantite": "1",
+        "unite": "pincée"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": "1",
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C (thermostat 6).",
+      "Étaler la pâte brisée dans un moule à tarte et la piquer avec une fourchette.",
+      "Faire revenir les lardons dans une poêle sans ajout de matière grasse.",
+      "Dans un saladier, battre les œufs avec la crème fraîche et le lait.",
+      "Ajouter le gruyère râpé, la muscade, le sel et le poivre à l'appareil.",
+      "Répartir les lardons sur le fond de tarte.",
+      "Verser l'appareil sur les lardons.",
+      "Enfourner pour 30 à 35 minutes, jusqu'à ce que la quiche soit dorée.",
+      "Laisser reposer quelques minutes avant de servir."
+    ],
+    "tempsPreparation": 15,
+    "tempsCuisson": 35,
+    "difficulte": "Facile",
+    "typeCuisine": "Française",
+    "regimeAlimentaire": ["Aucun"],
+    "calories": 350,
+    "noteMoyenne": 4.8,
+    "nombreAvis": 24
+  },
+  {
+    "titre": "Risotto aux champignons",
+    "description": "Un risotto crémeux aux champignons, parfumé au parmesan et au vin blanc.",
+    "ingredients": [
+      {
+        "nom": "Riz arborio",
+        "quantite": "300",
+        "unite": "g"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "quantite": "400",
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Gousse d'ail",
+        "quantite": "2",
+        "unite": ""
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "quantite": "1",
+        "unite": "litre"
+      },
+      {
+        "nom": "Vin blanc sec",
+        "quantite": "10",
+        "unite": "cl"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": "50",
+        "unite": "g"
+      },
+      {
+        "nom": "Parmesan râpé",
+        "quantite": "80",
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": "2",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Persil",
+        "quantite": "2",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Sel",
+        "quantite": "1",
+        "unite": "pincée"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": "1",
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Nettoyer et couper les champignons en lamelles.",
+      "Dans une casserole, faire chauffer le bouillon de légumes et le maintenir à frémissement.",
+      "Dans une grande poêle, faire revenir l'oignon finement émincé dans l'huile d'olive.",
+      "Ajouter l'ail haché et faire revenir une minute.",
+      "Ajouter le riz et le faire nacrer (devenir translucide) pendant 2 minutes en remuant.",
+      "Verser le vin blanc et laisser évaporer complètement.",
+      "Ajouter une louche de bouillon chaud et remuer jusqu'à absorption complète.",
+      "Continuer à ajouter le bouillon louche par louche en remuant constamment.",
+      "Après 10 minutes, ajouter les champignons.",
+      "Continuer la cuisson en ajoutant du bouillon pendant environ 8 minutes supplémentaires.",
+      "Lorsque le riz est cuit mais encore légèrement ferme, retirer du feu.",
+      "Incorporer le beurre et le parmesan râpé, mélanger vigoureusement.",
+      "Assaisonner de sel et poivre, parsemer de persil haché.",
+      "Laisser reposer 2 minutes avant de servir."
+    ],
+    "tempsPreparation": 15,
+    "tempsCuisson": 25,
+    "difficulte": "Moyen",
+    "typeCuisine": "Italienne",
+    "regimeAlimentaire": ["Végétarien"],
+    "calories": 450,
+    "noteMoyenne": 4.7,
+    "nombreAvis": 18
+  },
+  {
+    "titre": "Poulet Tikka Masala",
+    "description": "Un délicieux plat indien composé de morceaux de poulet marinés dans des épices et cuits dans une sauce tomate et crème onctueuse.",
+    "ingredients": [
+      {
+        "nom": "Blancs de poulet",
+        "quantite": "600",
+        "unite": "g"
+      },
+      {
+        "nom": "Yaourt nature",
+        "quantite": "150",
+        "unite": "g"
+      },
+      {
+        "nom": "Jus de citron",
+        "quantite": "2",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Gingembre frais râpé",
+        "quantite": "2",
+        "unite": "cuillères à café"
+      },
+      {
+        "nom": "Gousse d'ail",
+        "quantite": "3",
+        "unite": ""
+      },
+      {
+        "nom": "Garam masala",
+        "quantite": "2",
+        "unite": "cuillères à café"
+      },
+      {
+        "nom": "Cumin moulu",
+        "quantite": "1",
+        "unite": "cuillère à café"
+      },
+      {
+        "nom": "Curcuma",
+        "quantite": "1",
+        "unite": "cuillère à café"
+      },
+      {
+        "nom": "Piment de Cayenne",
+        "quantite": "1/2",
+        "unite": "cuillère à café"
+      },
+      {
+        "nom": "Oignon",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Tomates concassées",
+        "quantite": "400",
+        "unite": "g"
+      },
+      {
+        "nom": "Crème fraîche",
+        "quantite": "20",
+        "unite": "cl"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "quantite": "2",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Huile d'olive",
+        "quantite": "2",
+        "unite": "cuillères à soupe"
+      },
+      {
+        "nom": "Sel",
+        "quantite": "1",
+        "unite": "pincée"
+      },
+      {
+        "nom": "Poivre",
+        "quantite": "1",
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Couper les blancs de poulet en morceaux.",
+      "Dans un saladier, mélanger le yaourt, le jus de citron, le gingembre, 2 gousses d'ail écrasées, 1 cuillère à café de garam masala, le cumin et le curcuma.",
+      "Ajouter les morceaux de poulet et bien mélanger pour les enrober de marinade. Laisser mariner au réfrigérateur pendant au moins 2 heures, idéalement une nuit.",
+      "Dans une grande poêle, chauffer l'huile d'olive et faire revenir l'oignon émincé jusqu'à ce qu'il soit translucide.",
+      "Ajouter la gousse d'ail restante hachée et faire revenir une minute.",
+      "Ajouter les morceaux de poulet marinés et faire dorer de tous les côtés pendant environ 5 minutes.",
+      "Ajouter les tomates concassées, le reste du garam masala et le piment de Cayenne. Remuer et laisser mijoter 10 minutes.",
+      "Ajouter la crème fraîche, remuer et laisser mijoter encore 5 minutes.",
+      "Assaisonner avec du sel et du poivre selon votre goût.",
+      "Garnir de coriandre fraîche ciselée avant de servir avec du riz basmati."
+    ],
+    "tempsPreparation": 20,
+    "tempsCuisson": 25,
+    "difficulte": "Moyen",
+    "typeCuisine": "Indienne",
+    "regimeAlimentaire": ["Aucun"],
+    "calories": 380,
+    "noteMoyenne": 4.9,
+    "nombreAvis": 32
+  },
+  {
+    "titre": "Tarte aux pommes",
+    "description": "Une tarte aux pommes classique française, avec une délicieuse garniture de pommes caramélisées à la cannelle.",
+    "ingredients": [
+      {
+        "nom": "Pâte brisée",
+        "quantite": "1",
+        "unite": ""
+      },
+      {
+        "nom": "Pommes",
+        "quantite": "6",
+        "unite": ""
+      },
+      {
+        "nom": "Sucre",
+        "quantite": "100",
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "quantite": "50",
+        "unite": "g"
+      },
+      {
+        "nom": "Cannelle",
+        "quantite": "1",
+        "unite": "cuillère à café"
+      },
+      {
+        "nom": "Jus de citron",
+        "quantite": "1",
+        "unite": "cuillère à soupe"
+      },
+      {
+        "nom": "Œuf",
+        "quantite": "1",
+        "unite": ""
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 180°C.",
+      "Étaler la pâte brisée dans un moule à tarte et piquer le fond avec une fourchette.",
+      "Éplucher, évider et couper les pommes en fines tranches.",
+      "Dans une poêle, faire fondre le beurre avec le sucre jusqu'à obtenir un caramel léger.",
+      "Ajouter les pommes dans la poêle et les faire caraméliser pendant environ 5 minutes.",
+      "Ajouter la cannelle et le jus de citron, mélanger et retirer du feu.",
+      "Disposer les pommes caramélisées sur le fond de tarte.",
+      "Badigeonner les bords de la tarte avec l'œuf battu.",
+      "Enfourner pour 30 à 35 minutes, jusqu'à ce que la tarte soit dorée.",
+      "Laisser refroidir avant de servir."
+    ],
+    "tempsPreparation": 20,
+    "tempsCuisson": 35,
+    "difficulte": "Facile",
+    "typeCuisine": "Française",
+    "regimeAlimentaire": ["Végétarien"],
+    "calories": 280,
+    "noteMoyenne": 4.6,
+    "nombreAvis": 28
+  }
+]

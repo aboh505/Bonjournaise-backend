@@ -1,0 +1,328 @@
+{
+  "info": {
+    "name": "API Recettes de Cuisine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Inscription",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"nom\": \"Dupont\",\n    \"prenom\": \"Jean\",\n    \"email\": \"jean.dupont@example.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/api/auth/inscription",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "auth", "inscription"]
+            }
+          }
+        },
+        {
+          "name": "Connexion",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\": \"jean.dupont@example.com\",\n    \"password\": \"password123\"\n}"
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/api/auth/connexion",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "auth", "connexion"]
+            }
+          }
+        },
+        {
+          "name": "Profil",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "url": {
+              "raw": "{{BASE_URL}}/api/auth/profil",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "auth", "profil"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recettes",
+      "item": [
+        {
+          "name": "Toutes les recettes",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes?page=1&limit=10",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Créer une recette",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"titre\": \"Tarte aux pommes\",\n    \"description\": \"Une délicieuse tarte aux pommes traditionnelle\",\n    \"ingredients\": [\n        {\n            \"nom\": \"Pommes\",\n            \"quantite\": \"4\",\n            \"unite\": \"\"\n        },\n        {\n            \"nom\": \"Pâte brisée\",\n            \"quantite\": \"1\",\n            \"unite\": \"\"\n        },\n        {\n            \"nom\": \"Sucre\",\n            \"quantite\": \"100\",\n            \"unite\": \"g\"\n        }\n    ],\n    \"etapes\": [\n        \"Éplucher et couper les pommes en tranches\",\n        \"Étaler la pâte dans un moule\",\n        \"Disposer les pommes sur la pâte\",\n        \"Saupoudrer de sucre\",\n        \"Cuire 30 minutes à 180°C\"\n    ],\n    \"tempsPreparation\": 15,\n    \"tempsCuisson\": 30,\n    \"difficulte\": \"Facile\",\n    \"typeCuisine\": \"Française\",\n    \"regimeAlimentaire\": [\"Végétarien\"],\n    \"calories\": 250\n}"
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes"]
+            }
+          }
+        },
+        {
+          "name": "Obtenir une recette",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/{{recetteId}}",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "{{recetteId}}"]
+            }
+          }
+        },
+        {
+          "name": "Noter une recette",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"note\": 5\n}"
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/{{recetteId}}/noter",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "{{recetteId}}", "noter"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Commentaires",
+      "item": [
+        {
+          "name": "Ajouter un commentaire",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"contenu\": \"Cette recette est délicieuse ! J'ai ajouté un peu de vanille.\"\n}"
+            },
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/{{recetteId}}/commentaires",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "{{recetteId}}", "commentaires"]
+            }
+          }
+        },
+        {
+          "name": "Tous les commentaires d'une recette",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/{{recetteId}}/commentaires",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "{{recetteId}}", "commentaires"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Recherche",
+      "item": [
+        {
+          "name": "Recherche par texte",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/recherche?q=tarte",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "recherche"],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "tarte"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Recherche par ingrédients",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/recherche?ingredients=Pommes,Sucre",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "recherche"],
+              "query": [
+                {
+                  "key": "ingredients",
+                  "value": "Pommes,Sucre"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Recherche par temps maximum",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/recherche?tempsMax=20",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "recherche"],
+              "query": [
+                {
+                  "key": "tempsMax",
+                  "value": "20"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Favoris",
+      "item": [
+        {
+          "name": "Ajouter aux favoris",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/{{recetteId}}/favoris",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "{{recetteId}}", "favoris"]
+            }
+          }
+        },
+        {
+          "name": "Recettes favorites",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              }
+            ],
+            "url": {
+              "raw": "{{BASE_URL}}/api/recettes/favoris",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "recettes", "favoris"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Catégories",
+      "item": [
+        {
+          "name": "Toutes les catégories",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/categories",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "categories"]
+            }
+          }
+        },
+        {
+          "name": "Catégories par type",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{BASE_URL}}/api/categories?type=Cuisine",
+              "host": ["{{BASE_URL}}"],
+              "path": ["api", "categories"],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "Cuisine"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
