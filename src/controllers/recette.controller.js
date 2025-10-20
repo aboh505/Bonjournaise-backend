@@ -229,9 +229,7 @@ exports.deleteRecette = async (req, res) => {
   }
 };
 
-// @desc    Ajouter une note à une recette
-// @route   POST /api/recettes/:id/noter
-// @access  Private
+
 exports.noterRecette = async (req, res) => {
   try {
     const { note } = req.body;
